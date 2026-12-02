@@ -4,7 +4,7 @@
     {
       "name": "site-logo",
       "rows": [],
-      "id": "a8f3738f4cfe"
+      "id": "823c2942dc96"
     },
     {
       "name": "nav",
@@ -40,7 +40,7 @@
           }
         ]
       ],
-      "id": "b18d1894af2c"
+      "id": "a492ce8225c7"
     },
     {
       "name": "language-switcher",
@@ -48,7 +48,7 @@
         "short"
       ],
       "rows": [],
-      "id": "2b628fe0234a"
+      "id": "9f08b7d242b5"
     }
   ]
 }

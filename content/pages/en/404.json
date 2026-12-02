@@ -1,0 +1,33 @@
+{
+  "title": "Page not found",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "88ca7f7d80f6"
+    },
+    {
+      "h1": "This page is not here"
+    },
+    {
+      "p": "The address may be mistyped, or the page has moved. Everything else is still where it was."
+    },
+    {
+      "name": "buttons",
+      "rows": [
+        [
+          {
+            "link": "Go to the home page",
+            "page": "en/index"
+          }
+        ]
+      ],
+      "id": "257d873b0c94"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "7bfa96c8491a"
+    }
+  ]
+}

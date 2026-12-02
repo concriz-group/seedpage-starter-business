@@ -1,0 +1,19 @@
+# Clear Accounts
+
+> Clear Accounts: accounting, taxes and advice for small businesses and freelancers, explained in plain words.
+
+## English
+
+- [Numbers you can trust, advice you can use](https://business.demo.seedpage.uk/en/): Clear Accounts: accounting, taxes and advice for small businesses and freelancers, explained in plain words.
+- [About us](https://business.demo.seedpage.uk/en/about/): Who we are at Clear Accounts, and the people who answer your questions.
+- [Book a meeting](https://business.demo.seedpage.uk/en/contact/): Book a free first meeting with Clear Accounts: address, phone, e-mail and opening hours.
+- [Frequent questions](https://business.demo.seedpage.uk/en/faq/): Frequent questions about working with Clear Accounts: prices, documents and how we work.
+- [Services](https://business.demo.seedpage.uk/en/services/): Bookkeeping, taxes and advice for small businesses at Clear Accounts.
+
+## Português
+
+- [Números em que você confia, conselhos que você usa](https://business.demo.seedpage.uk/pt-br/): Clear Accounts: contabilidade, impostos e consultoria para pequenas empresas e autônomos, explicados em palavras simples.
+- [Quem somos](https://business.demo.seedpage.uk/pt-br/about/): Quem somos na Clear Accounts, e as pessoas que respondem às suas perguntas.
+- [Marcar reunião](https://business.demo.seedpage.uk/pt-br/contact/): Marque uma primeira reunião grátis com a Clear Accounts: endereço, telefone, e-mail e horário.
+- [Perguntas frequentes](https://business.demo.seedpage.uk/pt-br/faq/): Perguntas frequentes sobre trabalhar com a Clear Accounts: preços, documentos e como trabalhamos.
+- [Serviços](https://business.demo.seedpage.uk/pt-br/services/): Contabilidade, impostos e consultoria para pequenas empresas na Clear Accounts.
