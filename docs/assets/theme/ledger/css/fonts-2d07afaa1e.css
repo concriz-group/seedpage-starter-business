@@ -1,0 +1,6 @@
+@layer theme.base {
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: optional; src: url("../fonts/inter-latin-variable-c940764593.woff2") format("woff2"); }
+@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 300 600; font-display: optional; src: url("../fonts/newsreader-latin-variable-normal-01817351be.woff2") format("woff2"); }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 300 600; font-display: optional; src: url("../fonts/newsreader-latin-variable-italic-a99fb12768.woff2") format("woff2"); }
+
+}

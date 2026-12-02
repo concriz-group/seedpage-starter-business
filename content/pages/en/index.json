@@ -1,0 +1,253 @@
+{
+  "title": "Clear Accounts",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "a3343ac1291d"
+    },
+    {
+      "name": "container",
+      "id": "top",
+      "rows": []
+    },
+    {
+      "name": "hero",
+      "variants": [
+        "cover"
+      ],
+      "rows": [
+        [
+          {
+            "image": "hero.jpg",
+            "alt": "Numbers you can trust, advice you can use"
+          },
+          {
+            "title": "Numbers you can trust, advice you can use",
+            "level": 1,
+            "text": "Accounting, taxes and advice for small businesses and freelancers, explained in plain words."
+          },
+          {
+            "link": "Book a free first meeting",
+            "page": "en/contact"
+          }
+        ]
+      ],
+      "id": "768610d433eb"
+    },
+    {
+      "name": "/container",
+      "rows": [],
+      "id": "1b071bddbbcc"
+    },
+    {
+      "name": "facts",
+      "variants": [
+        "stats"
+      ],
+      "rows": [
+        [
+          "years helping small businesses",
+          "15+"
+        ],
+        [
+          "clients across the city",
+          "200+"
+        ],
+        [
+          "working day to answer you",
+          "1"
+        ]
+      ],
+      "id": "28bb5e0d4238"
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "rows": [
+        [
+          "Everything your business needs, in one place"
+        ]
+      ],
+      "id": "89f529bcbd6d"
+    },
+    {
+      "name": "cards",
+      "rows": [
+        [
+          {
+            "image": "service-books.jpg",
+            "alt": "Bookkeeping"
+          },
+          {
+            "title": "Bookkeeping",
+            "text": "Your books up to date every month, with a one-page summary you can read over coffee."
+          },
+          {
+            "link": "Learn more",
+            "page": "en/services"
+          }
+        ],
+        [
+          {
+            "image": "service-tax.jpg",
+            "alt": "Taxes"
+          },
+          {
+            "title": "Taxes",
+            "text": "Returns filed on time and no surprises: we tell you what is due before it is due."
+          },
+          {
+            "link": "Learn more",
+            "page": "en/services"
+          }
+        ],
+        [
+          {
+            "image": "service-advice.jpg",
+            "alt": "Advice"
+          },
+          {
+            "title": "Advice",
+            "text": "Opening a company, hiring your first person or raising prices: we help you decide."
+          },
+          {
+            "link": "Learn more",
+            "page": "en/services"
+          }
+        ]
+      ],
+      "id": "cc592f48e472"
+    },
+    {
+      "name": "container",
+      "variants": [
+        "band-dark"
+      ],
+      "id": "band",
+      "rows": []
+    },
+    {
+      "name": "teaser",
+      "variants": [
+        "band-dark"
+      ],
+      "rows": [
+        [
+          "image",
+          {
+            "image": "office.jpg",
+            "alt": "One person who knows your business"
+          }
+        ],
+        [
+          "pretitle",
+          "Why Clear Accounts"
+        ],
+        [
+          "title",
+          "One person who knows your business"
+        ],
+        [
+          "text",
+          "No call centre and no jargon. You get one accountant who knows your numbers, answers within a day and calls you when something needs a decision."
+        ],
+        [
+          "link",
+          {
+            "link": "Meet the team",
+            "page": "en/about"
+          }
+        ]
+      ],
+      "id": "a5dbb65c5c1d"
+    },
+    {
+      "name": "/container",
+      "rows": [],
+      "id": "4d3ee3ad684f"
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "rows": [
+        [
+          "What clients say"
+        ]
+      ],
+      "id": "9f049b79e5a7"
+    },
+    {
+      "name": "cards",
+      "variants": [
+        "quotes"
+      ],
+      "rows": [
+        [
+          {
+            "image": "rita.jpg",
+            "alt": "Rita Alves"
+          },
+          {
+            "title": "Rita Alves, bakery owner",
+            "text": "“They turned a shoebox of receipts into a clear plan. I finally know where my money goes.”"
+          }
+        ],
+        [
+          {
+            "image": "paulo.jpg",
+            "alt": "Paulo Mendes"
+          },
+          {
+            "title": "Paulo Mendes, designer",
+            "text": "“Quick answers, no jargon, and they remind me of every deadline before I even think of it.”"
+          }
+        ]
+      ],
+      "id": "4c17e9f94c3a"
+    },
+    {
+      "name": "container",
+      "variants": [
+        "band-accent"
+      ],
+      "id": "band-2",
+      "rows": []
+    },
+    {
+      "name": "cta",
+      "variants": [
+        "band-accent"
+      ],
+      "rows": [
+        [
+          {
+            "title": "The first meeting is free",
+            "text": "Tell us about your business and we show you, on paper, how we can help."
+          },
+          {
+            "link": "Book a meeting",
+            "page": "en/contact"
+          }
+        ]
+      ],
+      "id": "efc1b9cce1eb"
+    },
+    {
+      "name": "/container",
+      "rows": [],
+      "id": "47d0c360019c"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "218ebe5ac5da"
+    }
+  ]
+}

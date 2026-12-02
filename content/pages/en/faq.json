@@ -1,0 +1,72 @@
+{
+  "title": "Frequent questions",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "1d06fe88699b"
+    },
+    {
+      "h1": "Frequent questions"
+    },
+    {
+      "name": "accordion",
+      "rows": [
+        [
+          "How much does it cost?",
+          "It depends on how many documents you have each month. After a first talk we send you a fixed monthly price, in writing."
+        ],
+        [
+          "Do I have to come to the office?",
+          "No. Most clients send their documents by e-mail or a shared folder, and we meet by video when needed."
+        ],
+        [
+          "Can you take over from my current accountant?",
+          "Yes. We ask your current accountant for your books and take care of the handover."
+        ],
+        [
+          "What do I need to send you?",
+          "Your sales invoices, receipts for expenses and your bank statements. We give you a simple checklist."
+        ]
+      ],
+      "id": "eaa92596a17c"
+    },
+    {
+      "name": "container",
+      "variants": [
+        "band-accent"
+      ],
+      "id": "band",
+      "rows": []
+    },
+    {
+      "name": "cta",
+      "variants": [
+        "band-accent"
+      ],
+      "rows": [
+        [
+          {
+            "title": "Another question?",
+            "text": "Write to us and we answer within one working day."
+          },
+          {
+            "link": "Contact us",
+            "page": "en/contact"
+          }
+        ]
+      ],
+      "id": "a6f38954511c"
+    },
+    {
+      "name": "/container",
+      "rows": [],
+      "id": "7f15d5d2d936"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "75ab7090f35b"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "title": "Services",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "c15554418a00"
+    },
+    {
+      "h1": "Services"
+    },
+    {
+      "p": "Every client gets one person who knows their business. Pick what you need; you can change it at any time."
+    },
+    {
+      "name": "teaser",
+      "rows": [
+        [
+          "image",
+          {
+            "image": "service-books.jpg",
+            "alt": "Bookkeeping"
+          }
+        ],
+        [
+          "pretitle",
+          "Monthly"
+        ],
+        [
+          "title",
+          "Bookkeeping"
+        ],
+        [
+          "text",
+          "We record your sales and expenses, reconcile your bank and send you a one-page summary each month."
+        ],
+        [
+          "link",
+          {
+            "link": "Ask for a quote",
+            "page": "en/contact"
+          }
+        ]
+      ],
+      "id": "4a9c28ed6dc4"
+    },
+    {
+      "name": "teaser",
+      "rows": [
+        [
+          "image",
+          {
+            "image": "service-tax.jpg",
+            "alt": "Taxes"
+          }
+        ],
+        [
+          "pretitle",
+          "Every year"
+        ],
+        [
+          "title",
+          "Taxes"
+        ],
+        [
+          "text",
+          "Company and personal returns, payroll taxes and a calendar of what is due, so nothing is ever late."
+        ],
+        [
+          "link",
+          {
+            "link": "Ask for a quote",
+            "page": "en/contact"
+          }
+        ]
+      ],
+      "id": "09804505b88f"
+    },
+    {
+      "name": "teaser",
+      "rows": [
+        [
+          "image",
+          {
+            "image": "service-advice.jpg",
+            "alt": "Advice"
+          }
+        ],
+        [
+          "pretitle",
+          "When you need it"
+        ],
+        [
+          "title",
+          "Advice"
+        ],
+        [
+          "text",
+          "Starting a company, choosing how to be taxed, planning a big purchase or a new hire."
+        ],
+        [
+          "link",
+          {
+            "link": "Book a meeting",
+            "page": "en/contact"
+          }
+        ]
+      ],
+      "id": "b0a43cfcc0e9"
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "rows": [
+        [
+          "How we work"
+        ]
+      ],
+      "id": "fd932033d935"
+    },
+    {
+      "name": "facts",
+      "variants": [
+        "stats"
+      ],
+      "rows": [
+        [
+          "A first talk, free, by phone or in our office",
+          "01"
+        ],
+        [
+          "A clear proposal: what we do and what it costs, in writing",
+          "02"
+        ],
+        [
+          "Every month, your report, and a call when something needs a decision",
+          "03"
+        ]
+      ],
+      "id": "a6bf4fdfbbe1"
+    },
+    {
+      "name": "container",
+      "variants": [
+        "band-accent"
+      ],
+      "id": "band",
+      "rows": []
+    },
+    {
+      "name": "cta",
+      "variants": [
+        "band-accent"
+      ],
+      "rows": [
+        [
+          {
+            "title": "The first meeting is free",
+            "text": "Tell us about your business and we show you, on paper, how we can help."
+          },
+          {
+            "link": "Book a meeting",
+            "page": "en/contact"
+          }
+        ]
+      ],
+      "id": "dd0e505f92b3"
+    },
+    {
+      "name": "/container",
+      "rows": [],
+      "id": "c77ceec0de7b"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "ee077474e7a0"
+    }
+  ]
+}

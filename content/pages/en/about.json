@@ -1,0 +1,119 @@
+{
+  "title": "About us",
+  "content": [
+    {
+      "name": "main",
+      "rows": [],
+      "id": "88ca7f7d80f6"
+    },
+    {
+      "h1": "About us"
+    },
+    {
+      "p": "Clear Accounts started in 2010 with one desk and one idea: small businesses deserve the same care as big ones. Today we are a team of five, and we still answer the phone ourselves."
+    },
+    {
+      "name": "image",
+      "rows": [
+        [
+          {
+            "image": "team.jpg",
+            "alt": "Our team in a meeting"
+          },
+          "Our team, every Monday morning."
+        ]
+      ],
+      "id": "257d873b0c94"
+    },
+    {
+      "name": "columns",
+      "rows": [
+        [
+          {
+            "title": "How we started",
+            "text": "Marta opened the office after ten years in a large firm, where small clients always came last. Write your own story here: who you are and how you started."
+          },
+          {
+            "title": "What guides us",
+            "text": "Plain words, answers within a day and one person who knows your business. Say here why clients choose you."
+          }
+        ]
+      ],
+      "id": "7bfa96c8491a"
+    },
+    {
+      "name": "title",
+      "variants": [
+        "2",
+        "section"
+      ],
+      "rows": [
+        [
+          "The people you will talk to"
+        ]
+      ],
+      "id": "9320858b4cac"
+    },
+    {
+      "name": "profiles",
+      "rows": [
+        [
+          {
+            "link": "Marta Silva",
+            "fragment": "en/marta"
+          }
+        ],
+        [
+          {
+            "link": "João Costa",
+            "fragment": "en/joao"
+          }
+        ],
+        [
+          {
+            "link": "Lena Weber",
+            "fragment": "en/lena"
+          }
+        ]
+      ],
+      "id": "3fd6991e5c56"
+    },
+    {
+      "name": "container",
+      "variants": [
+        "band-accent"
+      ],
+      "id": "band",
+      "rows": []
+    },
+    {
+      "name": "cta",
+      "variants": [
+        "band-accent"
+      ],
+      "rows": [
+        [
+          {
+            "title": "The first meeting is free",
+            "text": "Tell us about your business and we show you, on paper, how we can help."
+          },
+          {
+            "link": "Book a meeting",
+            "page": "en/contact"
+          }
+        ]
+      ],
+      "id": "1066fc04f4d5"
+    },
+    {
+      "name": "/container",
+      "rows": [],
+      "id": "788c4cd95f36"
+    },
+    {
+      "name": "/main",
+      "rows": [],
+      "id": "c79e664ba25f"
+    }
+  ]
+}

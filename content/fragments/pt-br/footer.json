@@ -1,0 +1,37 @@
+{
+  "title": "footer",
+  "content": [
+    {
+      "name": "columns",
+      "rows": [
+        [
+          {
+            "title": "Clear Accounts",
+            "text": "Contabilidade, impostos e consultoria para pequenas empresas."
+          },
+          {
+            "title": "Visite-nos",
+            "text": "Rua do Porto, 40, 2º andar. Segunda a sexta, das 9h às 18h."
+          },
+          {
+            "title": "Fale conosco",
+            "text": "+55 11 5555-0142 · ola@example.com"
+          }
+        ]
+      ],
+      "id": "823c2942dc96"
+    },
+    {
+      "p": "© Clear Accounts. Escreva aqui o seu rodapé."
+    },
+    {
+      "p": [
+        "Feito com ",
+        {
+          "link": "SeedPage",
+          "href": "https://seedpage.uk/pt-br/"
+        }
+      ]
+    }
+  ]
+}
