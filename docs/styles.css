@@ -456,8 +456,8 @@ main { padding-block: var(--space-lg); }
   --color-primary: #2f6b55;
   --color-on-primary: #ffffff;
   --color-surface: #efe9de;
-  --font-body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-heading: Newsreader, Georgia, serif;
+  --font-body: Inter, "Inter Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: Newsreader, "Newsreader Fallback", Georgia, serif;
   --max-width: 72rem;
   --radius: 14px;
 }

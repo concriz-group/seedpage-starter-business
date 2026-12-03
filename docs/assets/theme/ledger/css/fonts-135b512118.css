@@ -3,4 +3,6 @@
 @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 300 600; font-display: optional; src: url("../fonts/newsreader-latin-variable-normal-01817351be.woff2") format("woff2"); }
 @font-face { font-family: "Newsreader"; font-style: italic; font-weight: 300 600; font-display: optional; src: url("../fonts/newsreader-latin-variable-italic-a99fb12768.woff2") format("woff2"); }
 
+@font-face { font-family: "Inter Fallback"; src: local("Arial"), local("ArialMT"); size-adjust: 107.30%; ascent-override: 90.28%; descent-override: 22.48%; line-gap-override: 0.00%; }
+@font-face { font-family: "Newsreader Fallback"; src: local("Times New Roman"), local("TimesNewRomanPSMT"); size-adjust: 100.40%; ascent-override: 73.21%; descent-override: 26.39%; line-gap-override: 0.00%; }
 }
